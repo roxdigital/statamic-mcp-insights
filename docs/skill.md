@@ -1,7 +1,7 @@
 # Skill snippet: log the user's request
 
 Paste into every skill that drives the Statamic MCP, and into an always-loaded
-instruction (`CLAUDE.md`, project instructions): a skill only helps when it triggers.
+instruction (project or workspace instructions): a skill only helps when it triggers.
 
 ```markdown
 ## First step, every task
